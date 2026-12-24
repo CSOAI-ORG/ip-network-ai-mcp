@@ -2,7 +2,7 @@
 IP Network AI MCP Server — Networking tools."""
 
 import sys, os
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 import ipaddress
 import socket
